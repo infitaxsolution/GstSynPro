@@ -62,15 +62,17 @@ function toggleFaq(el) {
 // ─── PRICING MODAL ───────────────────────────────────────────────────────────
 var plans = {
   silver: {
-    name: 'Silver Plan', icon: '🥈', desc: '1 User · 1 Year Validity',
-    orig: '₹300', curr: '₹150',
-    features: ['1 User License', '1 Year Validity', '2-Files Mode (As-Is Portal Upload)', '4-Files Mode (Standard Template Headers)', 'GSTR-2B & IMS Modes', 'IMS Action JSON Export (Portal Ready)', 'PDF & Excel Report Exports', 'Side-by-Side Matching', '100% Private Local Processing', 'Email Support', 'Price inclusive of GST'],
-    link: 'https://pages.razorpay.com/infitaxsolutionsilverplans'
+    name: 'Silver Plan', icon: '🥈', desc: '1 Device · 1 Year Validity',
+    curr: '₹300',
+    gstNote: 'GST-Inclusive (₹254.24 + ₹45.76 GST · SAC 997331)',
+    features: ['1 Device License (Unlink anytime)', '1 Year Validity', 'Dual Login: License Key + Linked Gmail', '2-Files Mode (As-Is Portal Upload)', '4-Files Mode (Standard Template Headers)', 'GSTR-2B & IMS Modes', '3-Mismatch False-Match Protection', 'IMS Action JSON, Excel & PDF Exports', '100% Local Browser Processing', 'Email Support'],
+    link: 'https://rzp.io/rzp/infitaxsolutionsilverplans'
   },
   gold: {
-    name: 'Gold Plan', icon: '🥇', desc: 'Up to 5 Users · 1 Year Validity',
-    orig: '₹700', curr: '₹350',
-    features: ['Up to 5 Users', '1 Year Validity', '2-Files Mode (As-Is Portal Upload)', '4-Files Mode (Standard Template Headers)', 'GSTR-2B & IMS Modes', 'IMS Action JSON Export (Portal Ready)', 'PDF & Excel Report Exports', 'Side-by-Side Matching', '100% Private Local Processing', 'Priority Support', 'Price inclusive of GST'],
+    name: 'Gold Plan', icon: '🥇', desc: 'Up to 5 Devices · 1 Year Validity',
+    curr: '₹700',
+    gstNote: 'GST-Inclusive (₹593.22 + ₹106.78 GST · SAC 997331)',
+    features: ['Up to 5 Devices (Just ₹140/PC/yr)', '1 Year Validity', 'Dual Login: License Key + Linked Gmail', 'Multi-Key Gmail Picker Supported', '2-Files Mode (As-Is Portal Upload)', '4-Files Mode (Standard Template Headers)', 'GSTR-2B & IMS Modes', '3-Mismatch False-Match Protection', 'IMS Action JSON, Excel & PDF Exports', 'Priority Email & WhatsApp Support'],
     link: 'https://pages.razorpay.com/infitaxsolutiongoldplans'
   }
 };
@@ -87,10 +89,9 @@ function openModal(plan) {
     '<div class="plan-tag">' + p.icon + ' ' + p.name + '</div>' +
     '<h3>Complete Your Purchase</h3>' +
     '<div class="modal-price-row">' +
-      '<span class="orig">' + p.orig + '</span>' +
-      '<span class="curr">' + p.curr + '</span>' +
-      '<span class="badge">50% OFF</span>' +
+      '<span class="curr">' + p.curr + ' <small style="font-size:14px;font-weight:500;color:#64748b">/ year</small></span>' +
     '</div>' +
+    '<p style="font-size:12px;color:#059669;font-weight:600;margin:-6px 0 12px">' + p.gstNote + '</p>' +
     '<ul class="modal-features">' + featureItems + '</ul>' +
     '<button class="pay-btn" onclick="goToPay(\'' + plan + '\')">💳 Pay ' + p.curr + ' — Secure Checkout →</button>' +
     '<p class="modal-note" style="margin-top:14px">🔒 Secure payment via Razorpay &nbsp;|&nbsp; All payment methods accepted<br>License key sent to your email instantly<br><strong>Questions?</strong> WhatsApp us at +91 6354030446</p>';
