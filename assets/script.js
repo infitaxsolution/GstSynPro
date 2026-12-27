@@ -66,14 +66,14 @@ var plans = {
     curr: '₹300',
     gstNote: 'GST-Inclusive (₹254.24 + ₹45.76 GST · SAC 997331)',
     features: ['1 Device License (Unlink anytime)', '1 Year Validity', 'Dual Login: License Key + Linked Gmail', '2-Files Mode (As-Is Portal Upload)', '4-Files Mode (Standard Template Headers)', 'GSTR-2B & IMS Modes', '3-Mismatch False-Match Protection', 'IMS Action JSON, Excel & PDF Exports', '100% Local Browser Processing', 'Email Support'],
-    link: 'https://rzp.io/rzp/infitaxsolutionsilverplans'
+    link: 'https://pages.razorpay.com/gstsyncsilver'
   },
   gold: {
     name: 'Gold Plan', icon: '🥇', desc: 'Up to 5 Devices · 1 Year Validity',
     curr: '₹700',
     gstNote: 'GST-Inclusive (₹593.22 + ₹106.78 GST · SAC 997331)',
     features: ['Up to 5 Devices (Just ₹140/PC/yr)', '1 Year Validity', 'Dual Login: License Key + Linked Gmail', 'Multi-Key Gmail Picker Supported', '2-Files Mode (As-Is Portal Upload)', '4-Files Mode (Standard Template Headers)', 'GSTR-2B & IMS Modes', '3-Mismatch False-Match Protection', 'IMS Action JSON, Excel & PDF Exports', 'Priority Email & WhatsApp Support'],
-    link: 'https://pages.razorpay.com/infitaxsolutiongoldplans'
+    link: 'https://pages.razorpay.com/gstsyncgold'
   }
 };
 
